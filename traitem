@@ -1,0 +1,208 @@
+import os
+import glob
+import random
+import shutil
+from collections import defaultdict
+from PIL import Image
+
+# ─── CHEMINS ──────────────────────────────────────────────────
+source_dir = r"C:\Users\p\Pictures\data\UR_fall_detection_dataset_cam0_rgb"
+output_dir = r"C:\Users\p\Pictures\data_organised_images_224"
+
+# ─── SPLIT TRAIN/TEST (optionnel) ─────────────────────────────
+# Remarque importante: pour éviter la fuite de données, on split par "vidéo" (adlXX / fallXX)
+# plutôt que par image (frames très corrélées).
+#
+# Tu peux activer sans modifier le code:
+#   $env:DO_TRAIN_TEST_SPLIT='1'
+#   python C:\Users\p\Desktop\traitem
+DO_TRAIN_TEST_SPLIT = os.environ.get("DO_TRAIN_TEST_SPLIT", "0") == "1"
+TEST_RATIO = float(os.environ.get("TEST_RATIO", "0.20"))
+RANDOM_SEED = int(os.environ.get("RANDOM_SEED", "42"))
+
+# True = copie (plus sûr, mais double l'espace disque), False = déplacer
+COPY_FILES_IN_SPLIT = os.environ.get("COPY_FILES_IN_SPLIT", "1") == "1"
+
+# Sortie: {split_output_dir}\train\{normal,fall} et {split_output_dir}\test\{normal,fall}
+split_output_dir = os.path.join(output_dir, "dataset_split")
+
+# ─── CRÉER LES DOSSIERS fall/ et normal/ ──────────────────────
+fall_dir   = os.path.join(output_dir, "fall")
+normal_dir = os.path.join(output_dir, "normal")
+
+os.makedirs(fall_dir,   exist_ok=True)
+os.makedirs(normal_dir, exist_ok=True)
+
+count_fall_imgs = 0
+count_normal_imgs = 0
+
+# Taille d'image cible pour l'IA (standard: 224x224)
+TARGET_SIZE = (224, 224)
+
+print(f"⌛ Redimensionnement des images en {TARGET_SIZE} en cours...")
+
+def process_and_save_image(src_path, dst_path):
+    with Image.open(src_path) as img:
+        # Convertir en RGB classique (sécurité) et redimensionner
+        if img.mode != 'RGB':
+            img = img.convert('RGB')
+        img_resized = img.resize(TARGET_SIZE)
+        img_resized.save(dst_path)
+
+# ─── PARCOURIR TOUS LES SOUS-DOSSIERS ─────────────────────────
+for folder_name in os.listdir(source_dir):
+    folder_path = os.path.join(source_dir, folder_name)
+
+    if not os.path.isdir(folder_path):
+        continue  # ignorer les fichiers
+
+    # Récupérer toutes les images de ce dossier (ex: .png ou .jpg)
+    images = sorted(glob.glob(os.path.join(folder_path, "*.*")))
+    total_images = len(images)
+    
+    if total_images == 0:
+        continue
+
+    print(f"Traitement du dossier : {folder_name} ({total_images} images)...")
+
+    # Si le dossier est "adl" (activité normale)
+    if folder_name.startswith("adl"):
+        for img_path in images:
+            img_name = f"{folder_name}_{os.path.basename(img_path)}"
+            dst_path = os.path.join(normal_dir, img_name)
+            process_and_save_image(img_path, dst_path)
+            count_normal_imgs += 1
+            
+    # Si le dossier est "fall" (chute)
+    elif folder_name.startswith("fall"):
+        # Heuristique : les premiers 60% de la vidéo sont normaux, la suite est la chute/au sol.
+        split_index = int(total_images * 0.60) 
+        
+        for i, img_path in enumerate(images):
+            img_name = f"{folder_name}_{os.path.basename(img_path)}"
+            
+            if i < split_index:
+                # Avant la chute -> normal
+                dst_path = os.path.join(normal_dir, img_name)
+                process_and_save_image(img_path, dst_path)
+                count_normal_imgs += 1
+            else:
+                # Pendant/Après la chute -> fall
+                dst_path = os.path.join(fall_dir, img_name)
+                process_and_save_image(img_path, dst_path)
+                count_fall_imgs += 1
+
+print("\n" + "="*45)
+print(f"  ✅ Images de chutes  (fall)   : {count_fall_imgs}")
+print(f"  ✅ Images normales   (normal) : {count_normal_imgs}")
+print(f"\n  📁 Résultat : {output_dir}")
+print("="*45)
+
+
+def _video_id_from_filename(filename: str) -> str:
+    # Nom attendu: "adl01_xxx.png" ou "fall05_xxx.jpg"
+    return filename.split("_", 1)[0]
+
+
+def _safe_int(n: float) -> int:
+    return int(n) if n > 0 else 0
+
+
+def split_train_test_by_video(
+    *,
+    normal_dir_path: str,
+    fall_dir_path: str,
+    out_dir: str,
+    test_ratio: float,
+    seed: int,
+    copy_files: bool,
+) -> None:
+    if not (0.0 < test_ratio < 1.0):
+        raise ValueError("test_ratio doit être entre 0 et 1")
+
+    train_normal = os.path.join(out_dir, "train", "normal")
+    train_fall = os.path.join(out_dir, "train", "fall")
+    test_normal = os.path.join(out_dir, "test", "normal")
+    test_fall = os.path.join(out_dir, "test", "fall")
+    for d in (train_normal, train_fall, test_normal, test_fall):
+        os.makedirs(d, exist_ok=True)
+
+    normal_files = sorted(glob.glob(os.path.join(normal_dir_path, "*.*")))
+    fall_files = sorted(glob.glob(os.path.join(fall_dir_path, "*.*")))
+
+    video_to_files = defaultdict(lambda: {"normal": [], "fall": []})
+    for p in normal_files:
+        vid = _video_id_from_filename(os.path.basename(p))
+        video_to_files[vid]["normal"].append(p)
+    for p in fall_files:
+        vid = _video_id_from_filename(os.path.basename(p))
+        video_to_files[vid]["fall"].append(p)
+
+    adl_videos = sorted([vid for vid in video_to_files.keys() if vid.startswith("adl")])
+    fall_videos = sorted([vid for vid in video_to_files.keys() if vid.startswith("fall")])
+    other_videos = sorted([vid for vid in video_to_files.keys() if vid not in set(adl_videos) | set(fall_videos)])
+
+    rng = random.Random(seed)
+    rng.shuffle(adl_videos)
+    rng.shuffle(fall_videos)
+    rng.shuffle(other_videos)
+
+    def pick_test(videos: list[str]) -> set[str]:
+        if not videos:
+            return set()
+        n_test = _safe_int(round(len(videos) * test_ratio))
+        if n_test == 0 and len(videos) >= 2:
+            n_test = 1
+        return set(videos[:n_test])
+
+    test_video_ids = pick_test(adl_videos) | pick_test(fall_videos) | pick_test(other_videos)
+    all_video_ids = set(video_to_files.keys())
+    train_video_ids = all_video_ids - test_video_ids
+
+    op = shutil.copy2 if copy_files else shutil.move
+    counts = {
+        "train_normal": 0,
+        "train_fall": 0,
+        "test_normal": 0,
+        "test_fall": 0,
+        "train_videos": len(train_video_ids),
+        "test_videos": len(test_video_ids),
+    }
+
+    def place_file(src_path: str, cls: str, split: str) -> None:
+        dst_dir = {
+            ("train", "normal"): train_normal,
+            ("train", "fall"): train_fall,
+            ("test", "normal"): test_normal,
+            ("test", "fall"): test_fall,
+        }[(split, cls)]
+        dst_path = os.path.join(dst_dir, os.path.basename(src_path))
+        op(src_path, dst_path)
+
+    for vid, files in video_to_files.items():
+        split = "test" if vid in test_video_ids else "train"
+        for p in files["normal"]:
+            place_file(p, "normal", split)
+            counts[f"{split}_normal"] += 1
+        for p in files["fall"]:
+            place_file(p, "fall", split)
+            counts[f"{split}_fall"] += 1
+
+    print("\n" + "=" * 45)
+    print("  📦 Split train/test terminé")
+    print(f"  Dossier : {out_dir}")
+    print(f"  Vidéos  : train={counts['train_videos']} | test={counts['test_videos']}")
+    print(f"  Images  : train normal={counts['train_normal']} | train fall={counts['train_fall']}")
+    print(f"           test  normal={counts['test_normal']}  | test  fall={counts['test_fall']}")
+    print("=" * 45)
+
+
+if DO_TRAIN_TEST_SPLIT:
+    split_train_test_by_video(
+        normal_dir_path=normal_dir,
+        fall_dir_path=fall_dir,
+        out_dir=split_output_dir,
+        test_ratio=TEST_RATIO,
+        seed=RANDOM_SEED,
+        copy_files=COPY_FILES_IN_SPLIT,
+    )
