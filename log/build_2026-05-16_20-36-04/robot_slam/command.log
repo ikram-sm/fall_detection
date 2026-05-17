@@ -1,0 +1,4 @@
+Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam -- -j6 -l6
+Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam -- -j6 -l6
+Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam
+Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam

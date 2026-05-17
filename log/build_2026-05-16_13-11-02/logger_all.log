@@ -1,0 +1,277 @@
+[0.449s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.450s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x75d9dfa1a530>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x75d9dfb93af0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x75d9dfb93af0>>)
+[1.064s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.065s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.065s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/korit/ROS2_4wheel_autonomous_robot'
+[1.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.066s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extensions ['ignore', 'ignore_ament_install']
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'ignore'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'ignore_ament_install'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extensions ['colcon_pkg']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'colcon_pkg'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extensions ['colcon_meta']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'colcon_meta'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extensions ['ros']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'ros'
+[1.097s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extensions ['cmake', 'python']
+[1.097s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'cmake'
+[1.097s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'python'
+[1.097s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extensions ['python_setup_py']
+[1.097s] Level 1:colcon.colcon_core.package_identification:_identify(gifs) by extension 'python_setup_py'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.099s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.099s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.099s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.100s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.100s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.100s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.103s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.104s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[1.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[1.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[1.114s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[1.115s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extensions ['ignore', 'ignore_ament_install']
+[1.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extension 'ignore'
+[1.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extension 'ignore_ament_install'
+[1.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extensions ['colcon_pkg']
+[1.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extension 'colcon_pkg'
+[1.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extensions ['colcon_meta']
+[1.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extension 'colcon_meta'
+[1.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extensions ['ros']
+[1.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_nav) by extension 'ros'
+[1.120s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_nav' with type 'ros.ament_cmake' and name 'robot_nav'
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extensions ['ignore', 'ignore_ament_install']
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extension 'ignore'
+[1.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extension 'ignore_ament_install'
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extensions ['colcon_pkg']
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extension 'colcon_pkg'
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extensions ['colcon_meta']
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extension 'colcon_meta'
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extensions ['ros']
+[1.122s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_slam) by extension 'ros'
+[1.124s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_slam' with type 'ros.ament_cmake' and name 'robot_slam'
+[1.125s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.125s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.125s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.125s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.125s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.248s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/korit/ROS2_4wheel_autonomous_robot/install
+[1.249s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 250 installed packages in /opt/ros/humble
+[1.252s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.556s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.557s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description', 'merge_install': False, 'path': '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_description', 'symlink_install': True, 'test_result_base': None}
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'cmake_args' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'cmake_target' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'cmake_clean_cache' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'cmake_clean_first' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'cmake_force_configure' from command line to 'False'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'ament_cmake_args' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'catkin_cmake_args' from command line to 'None'
+[1.557s] Level 5:colcon.colcon_core.verb:set package 'robot_nav' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.557s] DEBUG:colcon.colcon_core.verb:Building package 'robot_nav' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav', 'merge_install': False, 'path': '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_nav', 'symlink_install': True, 'test_result_base': None}
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'cmake_args' from command line to 'None'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'cmake_target' from command line to 'None'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'cmake_clean_cache' from command line to 'False'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'cmake_clean_first' from command line to 'False'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'cmake_force_configure' from command line to 'False'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'ament_cmake_args' from command line to 'None'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'catkin_cmake_args' from command line to 'None'
+[1.558s] Level 5:colcon.colcon_core.verb:set package 'robot_slam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.558s] DEBUG:colcon.colcon_core.verb:Building package 'robot_slam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam', 'merge_install': False, 'path': '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_slam', 'symlink_install': True, 'test_result_base': None}
+[1.558s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.559s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.560s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_description' with build type 'ament_cmake'
+[1.561s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_description'
+[1.571s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.572s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.573s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.580s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_nav' with build type 'ament_cmake'
+[1.581s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_nav'
+[1.582s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.583s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.592s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_slam' with build type 'ament_cmake'
+[1.592s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/korit/ROS2_4wheel_autonomous_robot/src/robot_slam'
+[1.592s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.592s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.635s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description -- -j6 -l6
+[1.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav -- -j6 -l6
+[1.708s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam -- -j6 -l6
+[1.775s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description -- -j6 -l6
+[1.833s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description
+[1.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav -- -j6 -l6
+[1.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav
+[1.946s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam -- -j6 -l6
+[1.968s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description' for CMake module files
+[2.000s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description' for CMake config files
+[1.998s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam
+[2.002s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[2.005s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[2.010s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[2.012s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description
+[2.013s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[2.018s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/bin'
+[2.022s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/lib/pkgconfig/robot_description.pc'
+[2.024s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/lib/python3.10/site-packages'
+[2.026s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/bin'
+[2.029s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.ps1'
+[2.035s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.dsv'
+[2.036s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.sh'
+[2.038s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.bash'
+[2.043s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.zsh'
+[2.046s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/colcon-core/packages/robot_description)
+[2.048s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[2.050s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description' for CMake module files
+[2.052s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description' for CMake config files
+[2.053s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[2.054s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[2.055s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[2.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/bin'
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/lib/pkgconfig/robot_description.pc'
+[2.059s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/lib/python3.10/site-packages'
+[2.060s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/bin'
+[2.061s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.ps1'
+[2.063s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.dsv'
+[2.067s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.sh'
+[2.070s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.bash'
+[2.073s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.zsh'
+[2.075s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/colcon-core/packages/robot_description)
+[2.085s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_nav)
+[2.087s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav' for CMake module files
+[2.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav
+[2.091s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav' for CMake config files
+[2.092s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_nav', 'cmake_prefix_path')
+[2.093s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/hook/cmake_prefix_path.ps1'
+[2.095s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/hook/cmake_prefix_path.dsv'
+[2.096s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/hook/cmake_prefix_path.sh'
+[2.097s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/bin'
+[2.097s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/lib/pkgconfig/robot_nav.pc'
+[2.098s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/lib/python3.10/site-packages'
+[2.098s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/bin'
+[2.099s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.ps1'
+[2.100s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.dsv'
+[2.100s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.sh'
+[2.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.bash'
+[2.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.zsh'
+[2.103s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/colcon-core/packages/robot_nav)
+[2.104s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_nav)
+[2.106s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav' for CMake module files
+[2.106s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav' for CMake config files
+[2.107s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_nav', 'cmake_prefix_path')
+[2.108s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/hook/cmake_prefix_path.ps1'
+[2.110s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/hook/cmake_prefix_path.dsv'
+[2.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/hook/cmake_prefix_path.sh'
+[2.113s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/bin'
+[2.114s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/lib/pkgconfig/robot_nav.pc'
+[2.115s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/lib/python3.10/site-packages'
+[2.115s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/bin'
+[2.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.ps1'
+[2.117s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.dsv'
+[2.118s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.sh'
+[2.119s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.bash'
+[2.119s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.zsh'
+[2.120s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/colcon-core/packages/robot_nav)
+[2.120s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_slam)
+[2.121s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam' for CMake module files
+[2.122s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam' for CMake config files
+[2.123s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam
+[2.123s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_slam', 'cmake_prefix_path')
+[2.124s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/hook/cmake_prefix_path.ps1'
+[2.124s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/hook/cmake_prefix_path.dsv'
+[2.126s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/hook/cmake_prefix_path.sh'
+[2.128s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/bin'
+[2.128s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/lib/pkgconfig/robot_slam.pc'
+[2.128s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/lib/python3.10/site-packages'
+[2.129s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/bin'
+[2.130s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.ps1'
+[2.133s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.dsv'
+[2.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.sh'
+[2.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.bash'
+[2.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.zsh'
+[2.138s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/colcon-core/packages/robot_slam)
+[2.139s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_slam)
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam' for CMake module files
+[2.141s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam' for CMake config files
+[2.141s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_slam', 'cmake_prefix_path')
+[2.142s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/hook/cmake_prefix_path.ps1'
+[2.143s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/hook/cmake_prefix_path.dsv'
+[2.144s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/hook/cmake_prefix_path.sh'
+[2.144s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/bin'
+[2.145s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/lib/pkgconfig/robot_slam.pc'
+[2.145s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/lib/python3.10/site-packages'
+[2.145s] Level 1:colcon.colcon_core.environment:checking '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/bin'
+[2.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.ps1'
+[2.147s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.dsv'
+[2.147s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.sh'
+[2.148s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.bash'
+[2.150s] INFO:colcon.colcon_core.shell:Creating package script '/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.zsh'
+[2.152s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/colcon-core/packages/robot_slam)
+[2.153s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.155s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.155s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.156s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.191s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.193s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.193s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.299s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.300s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/korit/ROS2_4wheel_autonomous_robot/install/local_setup.ps1'
+[2.303s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/korit/ROS2_4wheel_autonomous_robot/install/_local_setup_util_ps1.py'
+[2.307s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/korit/ROS2_4wheel_autonomous_robot/install/setup.ps1'
+[2.312s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/korit/ROS2_4wheel_autonomous_robot/install/local_setup.sh'
+[2.314s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/korit/ROS2_4wheel_autonomous_robot/install/_local_setup_util_sh.py'
+[2.317s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/korit/ROS2_4wheel_autonomous_robot/install/setup.sh'
+[2.319s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/korit/ROS2_4wheel_autonomous_robot/install/local_setup.bash'
+[2.320s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/korit/ROS2_4wheel_autonomous_robot/install/setup.bash'
+[2.322s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/korit/ROS2_4wheel_autonomous_robot/install/local_setup.zsh'
+[2.323s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/korit/ROS2_4wheel_autonomous_robot/install/setup.zsh'

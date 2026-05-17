@@ -15,7 +15,7 @@
           </horizontal>
         </scan>
         <range>
-          <min>1.0</min>
+          <min>0.01</min>
           <max>5.5</max>
         </range>
       </ray>

@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/config/nav2_params.yaml
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/launch/autonomous_mapping.launch.py
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/launch/navigation_launch.py
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/lib/robot_nav/autonomous_mapper.py
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/ament_index/resource_index/package_run_dependencies/robot_nav
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/ament_index/resource_index/parent_prefix_path/robot_nav
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/path.sh
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/path.dsv
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.bash
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.sh
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.zsh
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.dsv
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.dsv
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/ament_index/resource_index/packages/robot_nav
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/cmake/robot_navConfig.cmake
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/cmake/robot_navConfig-version.cmake
+-- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.xml

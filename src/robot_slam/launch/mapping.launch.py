@@ -12,6 +12,7 @@ def generate_launch_description():
     use_sim_time = LaunchConfiguration('use_sim_time')
     saved_map_path = LaunchConfiguration('saved_map_path')
     use_saved_map = LaunchConfiguration('use_saved_map')
+    slam_mode = LaunchConfiguration('slam_mode')
 
     default_map_path = PathJoinSubstitution(
         [FindPackageShare("robot_slam"), 'maps', 'boxes_map_serial']
@@ -37,6 +38,12 @@ def generate_launch_description():
         description='Whether to use a saved map or not'
     )
 
+    slam_mode_arg = DeclareLaunchArgument(
+        'slam_mode',
+        default_value='mapping',
+        description='slam_toolbox mode to use: mapping or localization'
+    )
+
     saved_map_path_arg = DeclareLaunchArgument(
         'saved_map_path',
         default_value=default_map_path,
@@ -48,7 +55,7 @@ def generate_launch_description():
         package='slam_toolbox',
         executable='async_slam_toolbox_node',
         name='slam',
-        parameters=[slam_params_file, {'use_sim_time': use_sim_time, 'map_file_name': saved_map_path}],
+        parameters=[slam_params_file, {'use_sim_time': use_sim_time, 'map_file_name': saved_map_path, 'mode': slam_mode}],
     )
 
     slam_node_no_map = Node(
@@ -56,13 +63,14 @@ def generate_launch_description():
         package='slam_toolbox',
         executable='async_slam_toolbox_node',
         name='slam',
-        parameters=[slam_params_file, {'use_sim_time': use_sim_time, 'map_file_name': ''}],
+        parameters=[slam_params_file, {'use_sim_time': use_sim_time, 'map_file_name': '', 'mode': slam_mode}],
     )
 
     return LaunchDescription([
         use_sim_time_arg,
         saved_map_path_arg,
         use_saved_map_arg,
+        slam_mode_arg,
         slam_params_file_arg,
         slam_node_saved_map,
         slam_node_no_map

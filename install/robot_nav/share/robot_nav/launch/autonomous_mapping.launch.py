@@ -1,0 +1,1 @@
+/home/korit/ROS2_4wheel_autonomous_robot/src/robot_nav/launch/autonomous_mapping.launch.py

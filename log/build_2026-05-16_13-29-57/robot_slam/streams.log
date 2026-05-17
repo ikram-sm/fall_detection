@@ -1,0 +1,33 @@
+[0.021s] Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam -- -j6 -l6
+[0.302s] Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam -- -j6 -l6
+[0.315s] Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam
+[0.356s] -- Install configuration: ""
+[0.357s] -- Execute custom install script
+[0.359s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/config/amcl.config.yaml
+[0.359s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/config/slam_toolbox_params.yaml
+[0.359s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/launch/amcl.launch.py
+[0.363s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/launch/mapping.launch.py
+[0.365s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/boxes_map.pgm
+[0.370s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/boxes_map.yaml
+[0.372s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/boxes_map_serial.data
+[0.374s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/boxes_map_serial.posegraph
+[0.374s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/new_boxes_map.pgm
+[0.377s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/new_boxes_map.yaml
+[0.377s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/new_boxes_map_serialize.data
+[0.377s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/maps/new_boxes_map_serialize.posegraph
+[0.378s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/ament_index/resource_index/package_run_dependencies/robot_slam
+[0.378s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/ament_index/resource_index/parent_prefix_path/robot_slam
+[0.379s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/environment/ament_prefix_path.sh
+[0.379s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/environment/ament_prefix_path.dsv
+[0.379s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/environment/path.sh
+[0.380s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/environment/path.dsv
+[0.380s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/local_setup.bash
+[0.381s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/local_setup.sh
+[0.381s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/local_setup.zsh
+[0.382s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/local_setup.dsv
+[0.382s] -- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.dsv
+[0.415s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/ament_index/resource_index/packages/robot_slam
+[0.426s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/cmake/robot_slamConfig.cmake
+[0.429s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/cmake/robot_slamConfig-version.cmake
+[0.429s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam/share/robot_slam/package.xml
+[0.455s] Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_slam

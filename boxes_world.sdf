@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sdf version='1.6'>
+  <world name='default'>
+    <physics name='default_physics' default='0' type='ode'>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <gravity>0 0 -9.8</gravity>
+    <scene>
+      <ambient>0.55 0.55 0.58 1</ambient>
+      <background>0.82 0.84 0.88 1</background>
+      <shadows>1</shadows>
+    </scene>
+    <light name='sun' type='directional'>
+      <cast_shadows>1</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <light name='ambient' type='ambient'>
+      <cast_shadows>0</cast_shadows>
+      <diffuse>0.45 0.45 0.45 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+    </light>
+    <model name='ground_plane'>
+      <static>true</static>
+      <link name='link'>
+        <collision name='collision'>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/Grey</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name='room_floor'>
+      <static>true</static>
+      <pose>0 0 0.01 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'>
+          <geometry>
+            <box>
+              <size>8 6 0.02</size>
+            </box>
+          </geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry>
+            <box>
+              <size>8 6 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.78 0.74 0.68 1</ambient>
+            <diffuse>0.78 0.74 0.68 1</diffuse>
+            <specular>0.08 0.08 0.08 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+    <model name='wall_north'>
+      <static>true</static>
+      <pose>0 3 1.5 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'>
+          <geometry><box><size>8 0.2 3</size></box></geometry>
+        </collision>
+        <visual name='visual'>
+          <geometry><box><size>8 0.2 3</size></box></geometry>
+          <material><ambient>0.92 0.92 0.92 1</ambient><diffuse>0.92 0.92 0.92 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name='wall_south_left'>
+      <static>true</static>
+      <pose>-1.8 -3 1.5 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>4.4 0.2 3</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>4.4 0.2 3</size></box></geometry><material><ambient>0.92 0.92 0.92 1</ambient><diffuse>0.92 0.92 0.92 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='wall_south_right'>
+      <static>true</static>
+      <pose>2.4 -3 1.5 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>3.2 0.2 3</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>3.2 0.2 3</size></box></geometry><material><ambient>0.92 0.92 0.92 1</ambient><diffuse>0.92 0.92 0.92 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='door_frame'>
+      <static>true</static>
+      <pose>0 -3 1.1 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>1.2 0.08 2.2</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>1.2 0.08 2.2</size></box></geometry><material><ambient>0.55 0.3 0.12 1</ambient><diffuse>0.55 0.3 0.12 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='door_leaf_open'>
+      <static>true</static>
+      <pose>-0.62 -2.55 1.0 0 0 1.57</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.04 0.9 2</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.04 0.9 2</size></box></geometry><material><ambient>0.48 0.24 0.1 1</ambient><diffuse>0.48 0.24 0.1 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='wall_west'>
+      <static>true</static>
+      <pose>-4 0 1.5 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.2 6 3</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.2 6 3</size></box></geometry><material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='wall_east_left'>
+      <static>true</static>
+      <pose>4 0.9 1.5 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.2 1.8 3</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.2 1.8 3</size></box></geometry><material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='wall_east_right'>
+      <static>true</static>
+      <pose>4 -1.8 1.5 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.2 2.4 3</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.2 2.4 3</size></box></geometry><material><ambient>0.9 0.9 0.9 1</ambient><diffuse>0.9 0.9 0.9 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='window_frame'>
+      <static>true</static>
+      <pose>4 1.15 1.6 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.06 1.2 1.2</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.06 1.2 1.2</size></box></geometry><material><ambient>0.35 0.2 0.08 1</ambient><diffuse>0.35 0.2 0.08 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='window_glass'>
+      <static>true</static>
+      <pose>3.96 1.15 1.6 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.01 1.0 0.9</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.01 1.0 0.9</size></box></geometry><material><ambient>0.4 0.7 0.9 0.35</ambient><diffuse>0.4 0.7 0.9 0.35</diffuse><transparency>0.65</transparency></material></visual>
+      </link>
+    </model>
+    <model name='bed_frame'>
+      <static>true</static>
+      <pose>-2.3 -1.5 0.2 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>2.1 1.1 0.4</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>2.1 1.1 0.4</size></box></geometry><material><ambient>0.45 0.24 0.14 1</ambient><diffuse>0.45 0.24 0.14 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='bed_mattress'>
+      <static>true</static>
+      <pose>-2.3 -1.5 0.48 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>2.0 1.0 0.18</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>2.0 1.0 0.18</size></box></geometry><material><ambient>0.82 0.82 0.85 1</ambient><diffuse>0.82 0.82 0.85 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='bed_pillow'>
+      <static>true</static>
+      <pose>-3.0 -1.5 0.62 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.5 0.9 0.12</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.5 0.9 0.12</size></box></geometry><material><ambient>0.95 0.95 0.98 1</ambient><diffuse>0.95 0.95 0.98 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='bed_nightstand'>
+      <static>true</static>
+      <pose>-1.0 -2.0 0.25 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.45 0.45 0.5</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.45 0.45 0.5</size></box></geometry><material><ambient>0.55 0.33 0.18 1</ambient><diffuse>0.55 0.33 0.18 1</diffuse></material></visual>
+      </link>
+    </model>
+    <model name='closet'>
+      <static>true</static>
+      <pose>-3.2 1.8 0.95 0 0 0</pose>
+      <link name='link'>
+        <collision name='collision'><geometry><box><size>0.8 0.6 1.9</size></box></geometry></collision>
+        <visual name='visual'><geometry><box><size>0.8 0.6 1.9</size></box></geometry><material><ambient>0.64 0.46 0.28 1</ambient><diffuse>0.64 0.46 0.28 1</diffuse></material></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

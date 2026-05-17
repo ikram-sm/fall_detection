@@ -1,0 +1,61 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/gazebo.launch.py
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/launch_sim.launch.py
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/launch_sim_ros_control.launch.py
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/robot.launch.py
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/rviz.launch.py
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/world_launch.py
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/BMW.urdf
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/BMW.urdf.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/BMW_core.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/camera.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/gazebo_control.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/inertial_macros.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/lidar.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/ros2_control.xacro
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myWorld/boxes_world.sdf
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/config.rviz
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/nav.config.rviz
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/sim.config.rviz
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/sim_map.config.rviz
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/config/gazebo_params.yaml
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/config/my_controllers.yaml
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/path.sh
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/path.dsv
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.bash
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.sh
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.zsh
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.dsv
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.dsv
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/ament_index/resource_index/packages/robot_description
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+-- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.xml

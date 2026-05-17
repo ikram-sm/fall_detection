@@ -1,0 +1,26 @@
+[0.056s] Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav': AMENT_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav -- -j6 -l6
+[0.471s] Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav' returned '0': AMENT_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav -- -j6 -l6
+[0.533s] Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav': AMENT_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav
+[0.566s] -- Install configuration: ""
+[0.571s] -- Execute custom install script
+[0.587s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/config/nav2_params.yaml
+[0.588s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/launch/autonomous_mapping.launch.py
+[0.589s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/launch/navigation_launch.py
+[0.589s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/launch/restart_sim_with_map.launch.py
+[0.590s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/lib/robot_nav/autonomous_mapper.py
+[0.590s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/ament_index/resource_index/package_run_dependencies/robot_nav
+[0.593s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/ament_index/resource_index/parent_prefix_path/robot_nav
+[0.593s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/ament_prefix_path.sh
+[0.593s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/ament_prefix_path.dsv
+[0.593s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/path.sh
+[0.594s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/environment/path.dsv
+[0.595s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.bash
+[0.596s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.sh
+[0.596s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.zsh
+[0.612s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/local_setup.dsv
+[0.614s] -- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.dsv
+[0.664s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/ament_index/resource_index/packages/robot_nav
+[0.665s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/cmake/robot_navConfig.cmake
+[0.667s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/cmake/robot_navConfig-version.cmake
+[0.669s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_nav/share/robot_nav/package.xml
+[0.672s] Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav' returned '0': AMENT_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/korit/ROS2_4wheel_autonomous_robot/install/robot_slam:/home/korit/ROS2_4wheel_autonomous_robot/install/robot_description:/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_nav

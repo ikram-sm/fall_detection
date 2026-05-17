@@ -16,7 +16,7 @@ def generate_launch_description():
 
     map_file_arg = DeclareLaunchArgument(
         "map_file",
-        default_value=PathJoinSubstitution([FindPackageShare("robot_slam"), "maps", "new_boxes_map.yaml"]),
+        default_value=PathJoinSubstitution([FindPackageShare("robot_slam"), "maps", "sdf_generated_map.yaml"]),
         description="Full path to the yaml map file",
     )
 

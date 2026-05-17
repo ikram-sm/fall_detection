@@ -1,0 +1,1 @@
+/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description/ament_cmake_core/robot_descriptionConfig-version.cmake

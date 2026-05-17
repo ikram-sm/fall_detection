@@ -6,7 +6,7 @@ import os
 from ament_index_python.packages import get_package_share_directory
 
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription
+from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, TimerAction
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 from launch.launch_description_sources import PythonLaunchDescriptionSource
@@ -17,6 +17,7 @@ def generate_launch_description():
   
   # launch configuration variables specific to simulation
   urdf_file = LaunchConfiguration('urdf_file')
+  world = LaunchConfiguration('world')
   
   use_sim_time = LaunchConfiguration('use_sim_time', default='True')
   
@@ -34,6 +35,12 @@ def generate_launch_description():
     default_value='true',
     description='whether to use sim_time'
   )
+
+  declare_world_cmd = DeclareLaunchArgument(
+    'world',
+    default_value=os.path.join(bringup_dir, 'models', 'myWorld', 'boxes_world.sdf'),
+    description='full path to the gazebo world file'
+  )
   
   # declare Nodes
   start_robot_state_publisher_cmd = Node(
@@ -45,11 +52,14 @@ def generate_launch_description():
     arguments=[urdf_file]
   )
   
-  spawn_robot_cmd = Node(
-    package='gazebo_ros',
-    executable='spawn_entity.py',
-    arguments=['-topic', 'robot_description', '-entity', 'BMW'],
-    output='screen'
+  spawn_robot_cmd = TimerAction(
+    period=3.0,
+    actions=[Node(
+      package='gazebo_ros',
+      executable='spawn_entity.py',
+      arguments=['-topic', 'robot_description', '-entity', 'BMW'],
+      output='screen'
+    )]
   )
   
   # Include Gazebo launch file
@@ -60,7 +70,10 @@ def generate_launch_description():
 
   start_gazebo_launch_file = IncludeLaunchDescription(
       PythonLaunchDescriptionSource([gazebo_launch_file]),
-      launch_arguments={'params_file' : gazebo_params_file_dir}.items()
+      launch_arguments={
+        'params_file': gazebo_params_file_dir,
+        'world': world,
+      }.items()
   )
   
   # create the launch description
@@ -68,6 +81,7 @@ def generate_launch_description():
   
   ld.add_action(declare_sim_time_cmd)
   ld.add_action(declare_urdf_cmd)
+  ld.add_action(declare_world_cmd)
   
   ld.add_action(start_robot_state_publisher_cmd)
   ld.add_action(start_gazebo_launch_file)

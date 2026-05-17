@@ -1,0 +1,42 @@
+[0.050s] Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description -- -j6 -l6
+[0.411s] Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description -- -j6 -l6
+[0.444s] Invoking command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description
+[0.454s] -- Install configuration: ""
+[0.456s] -- Execute custom install script
+[0.457s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/gazebo.launch.py
+[0.458s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/launch_sim.launch.py
+[0.459s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/launch_sim_ros_control.launch.py
+[0.459s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/robot.launch.py
+[0.462s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/rviz.launch.py
+[0.463s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/launch/world_launch.py
+[0.464s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/BMW.urdf
+[0.466s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/BMW.urdf.xacro
+[0.473s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/BMW_core.xacro
+[0.478s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/camera.xacro
+[0.478s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/gazebo_control.xacro
+[0.480s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/inertial_macros.xacro
+[0.482s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/lidar.xacro
+[0.488s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myCar/ros2_control.xacro
+[0.489s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/models/myWorld/boxes_world.sdf
+[0.490s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/config.rviz
+[0.491s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/nav.config.rviz
+[0.493s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/sim.config.rviz
+[0.495s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/rviz/sim_map.config.rviz
+[0.500s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/config/gazebo_params.yaml
+[0.500s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/config/my_controllers.yaml
+[0.506s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[0.509s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[0.510s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[0.511s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[0.516s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/path.sh
+[0.518s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/environment/path.dsv
+[0.520s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.bash
+[0.527s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.sh
+[0.529s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.zsh
+[0.529s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/local_setup.dsv
+[0.529s] -- Symlinking: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.dsv
+[0.551s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[0.552s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[0.553s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[0.554s] -- Up-to-date symlink: /home/korit/ROS2_4wheel_autonomous_robot/install/robot_description/share/robot_description/package.xml
+[0.568s] Invoked command in '/home/korit/ROS2_4wheel_autonomous_robot/build/robot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/korit/ROS2_4wheel_autonomous_robot/build/robot_description
