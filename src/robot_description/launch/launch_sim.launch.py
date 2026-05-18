@@ -20,7 +20,7 @@ def generate_launch_description():
   )
   
   # launch rviz
-  rviz_config_file_path = os.path.join(bringup_dir, 'rviz', 'sim_map.config.rviz')
+  rviz_config_file_path = os.path.join(bringup_dir, 'rviz', 'nav.config.rviz')
   rviz_config_file_arg = LaunchConfiguration('rviz_config_file',
                                              default=rviz_config_file_path)
   

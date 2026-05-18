@@ -259,12 +259,12 @@
         <scan>
           <horizontal>
             <samples>360</samples>
-            <min_angle>0.0</min_angle>
-            <max_angle>6.28</max_angle>
+            <min_angle>-3.14159</min_angle>
+            <max_angle>3.14159</max_angle>
           </horizontal>
         </scan>
         <range>
-          <min>0.01</min>
+          <min>1.0</min>
           <max>5.5</max>
         </range>
       </ray>
